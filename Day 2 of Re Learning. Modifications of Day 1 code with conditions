@@ -1,0 +1,43 @@
+#include <iostream>
+#include <string>
+
+int main()
+{
+    // day 2 code
+    // had a stop in learning because some random house situations
+
+    //modification of day 1 code
+    //adding of condtions if else and while
+    float mSalary=0;
+    float Goal=0;
+    float xMonths;
+    std::cout<<"What is your monthly salary ?in $ \n";
+    std::cin>>mSalary;
+    std::cout<<"What is your goal? in $ \n";
+    std::cin>>Goal;
+    while (mSalary <=0)
+    {
+    std::cout << "Salary must be greater than 0. Try again: ";
+    std::cin >> mSalary;
+    }
+    while(Goal<=0)
+    {
+        std::cout << "Goal must be greater than 0. Try again: ";
+    std::cin >> Goal;
+    }
+    xMonths = Goal / mSalary;
+    if (xMonths<=6)
+    {
+        std::cout<<"Fast track! You can hit this within half a year.";
+    }
+    else if ( (xMonths >6 ) &&(xMonths<=24) )
+    {
+        std::cout<< "Solid medium-term goal.";
+    }
+    else
+    {
+     std::cout<<"It will take "<<xMonths<<" months.";
+    }
+    return 0;
+}
+
